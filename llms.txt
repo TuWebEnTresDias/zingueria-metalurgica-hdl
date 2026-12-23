@@ -1,0 +1,11 @@
+# Zinguería y Metalúrgica HDL
+
+> Zinguería, herrería y metalurgia en Misiones: fabricación, instalación y reparación de piezas y estructuras.
+
+## Páginas públicas
+
+- [Sitio oficial](https://zingueriahdl.com/): Presentación del negocio.
+- [Servicios](https://zingueriahdl.com/#servicios): Zinguería, herrería, hojalatería, soldadura, fabricaciones especiales y reparaciones.
+- [Trabajos](https://zingueriahdl.com/#trabajos): Galería de trabajos.
+- [Sobre HDL](https://zingueriahdl.com/#hdl): Información de la empresa.
+- [Contacto](https://zingueriahdl.com/#contacto): Consultas sobre proyectos.
