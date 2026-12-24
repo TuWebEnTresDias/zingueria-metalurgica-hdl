@@ -256,3 +256,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 @media (min-width: 601px) and (max-width: 700px) {
   body .tw3-consent-panel { bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* UX desktop: evitar que el aviso de privacidad tape el CTA principal del hero. */
+@media (min-width: 701px) {
+  body .tw3-consent-panel { left: auto; right: 16px; }
+}
