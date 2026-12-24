@@ -241,3 +241,18 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* UX: navegación y controles accesibles */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #a24a2b; outline-offset: 3px; }
+.site-footer a:focus-visible { outline-color: var(--orange-light); }
+@media (max-width: 700px) {
+  .menu-toggle { min-width: 44px; min-height: 44px; }
+  .mobile-cta { bottom: calc(.75rem + env(safe-area-inset-bottom, 0px)); }
+  body { padding-bottom: calc(4.6rem + env(safe-area-inset-bottom, 0px)); }
+  html { scroll-padding-bottom: calc(4.6rem + env(safe-area-inset-bottom, 0px)); }
+  .site-footer { padding-bottom: 1.1rem; }
+}
+@media (min-width: 601px) and (max-width: 700px) {
+  body .tw3-consent-panel { bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
+}
